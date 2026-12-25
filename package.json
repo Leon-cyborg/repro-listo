@@ -1,0 +1,14 @@
+{
+  "name": "repro-listo",
+  "version": "0.1.0",
+  "description": "Editor local y CLI para convertir notas en reportes de fallos reproducibles en Markdown.",
+  "license": "MIT",
+  "type": "commonjs",
+  "homepage": "https://leon-cyborg.github.io/repro-listo/",
+  "repository": { "type": "git", "url": "git+https://github.com/Leon-cyborg/repro-listo.git" },
+  "bugs": { "url": "https://github.com/Leon-cyborg/repro-listo/issues" },
+  "engines": { "node": ">=20" },
+  "bin": { "repro-listo": "cli.cjs" },
+  "files": ["cli.cjs", "core.js", "index.html", "app.js", "styles.css", "ejemplo.json"],
+  "keywords": ["github", "bug-report", "markdown", "triage"]
+}

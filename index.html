@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repro Listo</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="core.js"></script>
+<script defer src="app.js"></script>
+<header><a href="#inicio">Repro Listo</a><span>Editor de reportes para GitHub</span></header>
+<main id="inicio">
+  <div class="intro">
+    <h1>Haz que tu reporte se pueda reproducir.</h1>
+    <p>Ordena tus notas en un reporte Markdown que otra persona pueda seguir. Prueba con un ejemplo o empieza con tu propio caso.</p>
+    <button id="example" type="button" class="secondary">Cargar ejemplo ficticio</button>
+  </div>
+  <div class="workspace">
+    <form id="editor" class="panel">
+      <h2>Describe el fallo</h2>
+      <label>Título <input name="title" required maxlength="160" placeholder="La lista pierde el filtro al volver"></label>
+      <label>Pasos para reproducir <textarea name="steps" required rows="4" maxlength="12000" placeholder="Un paso por línea"></textarea></label>
+      <div class="pair">
+        <label>Resultado esperado <textarea name="expected" required rows="3" maxlength="6000"></textarea></label>
+        <label>Resultado observado <textarea name="actual" required rows="3" maxlength="6000"></textarea></label>
+      </div>
+      <label>Entorno <input name="environment" required maxlength="500" placeholder="Versión, sistema, navegador o dispositivo"></label>
+      <label>Evidencia adicional (opcional)<textarea name="evidence" rows="3" maxlength="20000" placeholder="Mensaje de error o nota relevante"></textarea></label>
+    </form>
+    <section class="panel result" aria-labelledby="result-title">
+      <div class="result-head">
+        <h2 id="result-title">Borrador Markdown</h2>
+        <label>Idioma <select id="lang"><option value="es">Español</option><option value="en">English</option></select></label>
+      </div>
+      <p id="readiness">Completa los campos para generar el reporte.</p>
+      <textarea id="output" rows="17" readonly aria-label="Vista previa del reporte Markdown"></textarea>
+      <div class="actions">
+        <button id="download" type="button" disabled>Descargar .md</button>
+        <button id="copy" type="button" class="secondary" disabled>Copiar Markdown</button>
+        <button id="review" type="button" class="secondary" disabled>Copiar prompt para IA</button>
+      </div>
+      <p id="feedback" role="status"></p>
+      <p class="privacy">El borrador se procesa en esta página. Revisa la vista previa antes de publicar o pegar el prompt en Claude u otro chat. La detección de credenciales cubre patrones comunes.</p>
+      <textarea id="fallback" hidden readonly rows="6" aria-label="Texto seleccionado para copiar"></textarea>
+    </section>
+  </div>
+</main>
+</html>

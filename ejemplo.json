@@ -1,0 +1,8 @@
+{
+  "title": "El filtro se pierde al volver a la lista",
+  "steps": "Abre la lista de tareas.\nFiltra por «Pendientes».\nAbre una tarea y vuelve a la lista.",
+  "expected": "La lista conserva el filtro «Pendientes».",
+  "actual": "La lista vuelve a mostrar todas las tareas.",
+  "environment": "Aplicación ficticia v1.2.0 · Windows 11 · Firefox",
+  "evidence": ""
+}
